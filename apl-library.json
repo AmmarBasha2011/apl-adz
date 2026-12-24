@@ -1,0 +1,20 @@
+{
+  "name": "adz",
+  "package": "adz",
+  "version": "1.0.0",
+  "title": "مكتبة adz للغة APL",
+  "description": "مكتبة adz للغة APL. كلمات عربية للغة APL تلف حزمة adz.",
+  "entry": "adz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adz"
+}
